@@ -1,6 +1,6 @@
 # Portfolio
 Здесь я немного расскажу о себе
-# 👋 Привет, я [Данил ВАфин] - Flutter Developer
+# 👋 Привет, я [Данил Вафин] - Flutter Developer
 
 <img src="assets/banner.gif" width="100%" alt="Flutter Banner">
 
@@ -27,16 +27,12 @@
 Плавные переходы между состояниями 
 Полностью кастомный UI
 
-### 🛍 [E-commerce UI Clone](https://github.com/твой-ник/flutter-ecommerce-ui)
-Клон интерфейса маркетплейса с анимациями
-- **Стек:** Flutter, Provider, Custom Animations
-- **Фичи:** Плавные переходы, кастомные виджеты
 
 
 ## 📫 Контакты
 
 - **📧 Email:** ( zderv1234515@icloud.com ) 
-- **📱 Telegram:** [ @stepan_gtt ]
+- **📱 Telegram:** ( @stepan_gtt )
 
 ## 🎯 Цели на ближайшее будущее
 
